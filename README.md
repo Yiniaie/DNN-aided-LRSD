@@ -42,8 +42,7 @@ Please download the datasets from their official sources:
 - IRDST  
   Paper: Receptive-Field and Direction Induced Attention Network for Infrared Dim Small Target Detection With a Large-Scale Dataset IRDS. [Official link](https://xzbai.buaa.edu.cn/datasets.html)
 
-We also provide a direct download link for convenience: [Baidu Cloud](https://pan.baidu.com/s/125IV9Il24ephlrH36ZZMjQ?pwd=uty7)
-
+We also provide a direct download link for convenience: [Baidu Cloud](https://pan.baidu.com/s/1Io_9FrPzlJ60K5Vyk0EyYA?pwd=5mgg)
 
 After downloading, please organize the data as follows:
 ```
